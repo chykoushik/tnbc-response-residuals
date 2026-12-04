@@ -1,0 +1,25 @@
+inclusion	Timepoint	Arm	batch	Freq
+Excluded	Baseline	CT	Batch 1	5
+Included	Baseline	CT	Batch 1	12
+Excluded	D1C2	CT	Batch 1	2
+Included	D1C2	CT	Batch 1	8
+Excluded	Baseline	CT/A	Batch 1	2
+Included	Baseline	CT/A	Batch 1	4
+Excluded	D1C2	CT/A	Batch 1	0
+Included	D1C2	CT/A	Batch 1	8
+Excluded	Baseline	CT	Batch 2	6
+Included	Baseline	CT	Batch 2	3
+Excluded	D1C2	CT	Batch 2	0
+Included	D1C2	CT	Batch 2	5
+Excluded	Baseline	CT/A	Batch 2	3
+Included	Baseline	CT/A	Batch 2	6
+Excluded	D1C2	CT/A	Batch 2	1
+Included	D1C2	CT/A	Batch 2	5
+Excluded	Baseline	CT	Batch 3	32
+Included	Baseline	CT	Batch 3	64
+Excluded	D1C2	CT	Batch 3	4
+Included	D1C2	CT	Batch 3	66
+Excluded	Baseline	CT/A	Batch 3	43
+Included	Baseline	CT/A	Batch 3	61
+Excluded	D1C2	CT/A	Batch 3	3
+Included	D1C2	CT/A	Batch 3	58

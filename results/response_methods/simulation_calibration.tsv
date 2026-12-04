@@ -1,0 +1,214 @@
+parameter	key	subkey	mean	sd	value	source
+baseline	baseline_immune_interferon		0.252340030955396	0.0445320368014132		NeoTRIP empirical calibration
+baseline	baseline_proliferation		0.267226925566343	0.0357106555837197		NeoTRIP empirical calibration
+baseline	baseline_stromal_emt		0.238520460109751	0.0378809635180721		NeoTRIP empirical calibration
+baseline	baseline_dna_repair		0.254473773284658	0.0120835472861409		NeoTRIP empirical calibration
+baseline	baseline_hypoxia_stress		0.181707257731232	0.0199808731245344		NeoTRIP empirical calibration
+baseline	baseline_apoptosis		0.237145210001405	0.016174956234733		NeoTRIP empirical calibration
+followup	d1c2_immune_interferon		0.286431891093288	0.0362219316501144		NeoTRIP empirical calibration
+followup	d1c2_proliferation		0.209225054171943	0.0330027852094937		NeoTRIP empirical calibration
+followup	d1c2_stromal_emt		0.252050299704517	0.0320384140868959		NeoTRIP empirical calibration
+followup	d1c2_dna_repair		0.240960775063185	0.0126380008288469		NeoTRIP empirical calibration
+followup	d1c2_hypoxia_stress		0.178446302464114	0.0166294002131611		NeoTRIP empirical calibration
+followup	d1c2_apoptosis		0.249726225593482	0.0125514151082797		NeoTRIP empirical calibration
+change	delta_immune_interferon		0.0340918601378922	0.041960868190072		NeoTRIP empirical calibration
+change	delta_proliferation		-0.0580018713943999	0.0439387657419486		NeoTRIP empirical calibration
+change	delta_stromal_emt		0.0135298395947657	0.0324331548571919		NeoTRIP empirical calibration
+change	delta_dna_repair		-0.0135129982214734	0.0149723733574858		NeoTRIP empirical calibration
+change	delta_hypoxia_stress		-0.00326095526711769	0.0197775536969849		NeoTRIP empirical calibration
+change	delta_apoptosis		0.0125810155920775	0.0181849783450081		NeoTRIP empirical calibration
+b	baseline_cancer_epithelial		0.396138958368526	0.130161690188482		NeoTRIP empirical calibration
+b	baseline_immune_fraction		0.260877248986988	0.162026494249286		NeoTRIP empirical calibration
+b	baseline_stromal_fraction		0.252007451328397	0.0931846133446553		NeoTRIP empirical calibration
+b	normal		0.0909763413160889	0.0497814636976692		NeoTRIP empirical calibration
+f	baseline_cancer_epithelial		0.226604578775882	0.101511977762042		NeoTRIP empirical calibration
+f	baseline_immune_fraction		0.383876156816345	0.176428378511028		NeoTRIP empirical calibration
+f	baseline_stromal_fraction		0.334755279694712	0.119843660491649		NeoTRIP empirical calibration
+f	normal		0.0547639847130608	0.0465422311780497		NeoTRIP empirical calibration
+baseline_corr	baseline_immune_interferon	baseline_immune_interferon			1	NeoTRIP empirical calibration
+baseline_corr	baseline_proliferation	baseline_immune_interferon			-0.0877291044032471	NeoTRIP empirical calibration
+baseline_corr	baseline_stromal_emt	baseline_immune_interferon			-0.0203227962330156	NeoTRIP empirical calibration
+baseline_corr	baseline_dna_repair	baseline_immune_interferon			-0.144525793513094	NeoTRIP empirical calibration
+baseline_corr	baseline_hypoxia_stress	baseline_immune_interferon			0.00167670606719136	NeoTRIP empirical calibration
+baseline_corr	baseline_apoptosis	baseline_immune_interferon			0.620491673359309	NeoTRIP empirical calibration
+baseline_corr	baseline_immune_interferon	baseline_proliferation			-0.0877291044032471	NeoTRIP empirical calibration
+baseline_corr	baseline_proliferation	baseline_proliferation			1	NeoTRIP empirical calibration
+baseline_corr	baseline_stromal_emt	baseline_proliferation			-0.532741764889684	NeoTRIP empirical calibration
+baseline_corr	baseline_dna_repair	baseline_proliferation			0.663847542493455	NeoTRIP empirical calibration
+baseline_corr	baseline_hypoxia_stress	baseline_proliferation			-0.355479942700815	NeoTRIP empirical calibration
+baseline_corr	baseline_apoptosis	baseline_proliferation			-0.44650227744517	NeoTRIP empirical calibration
+baseline_corr	baseline_immune_interferon	baseline_stromal_emt			-0.0203227962330156	NeoTRIP empirical calibration
+baseline_corr	baseline_proliferation	baseline_stromal_emt			-0.532741764889684	NeoTRIP empirical calibration
+baseline_corr	baseline_stromal_emt	baseline_stromal_emt			1	NeoTRIP empirical calibration
+baseline_corr	baseline_dna_repair	baseline_stromal_emt			-0.278882342985125	NeoTRIP empirical calibration
+baseline_corr	baseline_hypoxia_stress	baseline_stromal_emt			0.805642120951219	NeoTRIP empirical calibration
+baseline_corr	baseline_apoptosis	baseline_stromal_emt			0.542526100122562	NeoTRIP empirical calibration
+baseline_corr	baseline_immune_interferon	baseline_dna_repair			-0.144525793513094	NeoTRIP empirical calibration
+baseline_corr	baseline_proliferation	baseline_dna_repair			0.663847542493455	NeoTRIP empirical calibration
+baseline_corr	baseline_stromal_emt	baseline_dna_repair			-0.278882342985125	NeoTRIP empirical calibration
+baseline_corr	baseline_dna_repair	baseline_dna_repair			1	NeoTRIP empirical calibration
+baseline_corr	baseline_hypoxia_stress	baseline_dna_repair			-0.020504763101388	NeoTRIP empirical calibration
+baseline_corr	baseline_apoptosis	baseline_dna_repair			-0.150989168955364	NeoTRIP empirical calibration
+baseline_corr	baseline_immune_interferon	baseline_hypoxia_stress			0.00167670606719136	NeoTRIP empirical calibration
+baseline_corr	baseline_proliferation	baseline_hypoxia_stress			-0.355479942700815	NeoTRIP empirical calibration
+baseline_corr	baseline_stromal_emt	baseline_hypoxia_stress			0.805642120951219	NeoTRIP empirical calibration
+baseline_corr	baseline_dna_repair	baseline_hypoxia_stress			-0.020504763101388	NeoTRIP empirical calibration
+baseline_corr	baseline_hypoxia_stress	baseline_hypoxia_stress			1	NeoTRIP empirical calibration
+baseline_corr	baseline_apoptosis	baseline_hypoxia_stress			0.498536319750206	NeoTRIP empirical calibration
+baseline_corr	baseline_immune_interferon	baseline_apoptosis			0.620491673359309	NeoTRIP empirical calibration
+baseline_corr	baseline_proliferation	baseline_apoptosis			-0.44650227744517	NeoTRIP empirical calibration
+baseline_corr	baseline_stromal_emt	baseline_apoptosis			0.542526100122562	NeoTRIP empirical calibration
+baseline_corr	baseline_dna_repair	baseline_apoptosis			-0.150989168955364	NeoTRIP empirical calibration
+baseline_corr	baseline_hypoxia_stress	baseline_apoptosis			0.498536319750206	NeoTRIP empirical calibration
+baseline_corr	baseline_apoptosis	baseline_apoptosis			1	NeoTRIP empirical calibration
+residual_corr	immune_interferon	immune_interferon			1	NeoTRIP empirical calibration
+residual_corr	proliferation	immune_interferon			0.00376433673236768	NeoTRIP empirical calibration
+residual_corr	stromal_emt	immune_interferon			0.0357160954019469	NeoTRIP empirical calibration
+residual_corr	dna_repair	immune_interferon			0.022921436054408	NeoTRIP empirical calibration
+residual_corr	hypoxia_stress	immune_interferon			-0.00552037595324269	NeoTRIP empirical calibration
+residual_corr	apoptosis	immune_interferon			0.575748843638386	NeoTRIP empirical calibration
+residual_corr	immune_interferon	proliferation			0.00376433673236768	NeoTRIP empirical calibration
+residual_corr	proliferation	proliferation			1	NeoTRIP empirical calibration
+residual_corr	stromal_emt	proliferation			-0.224994891303051	NeoTRIP empirical calibration
+residual_corr	dna_repair	proliferation			0.605592840741013	NeoTRIP empirical calibration
+residual_corr	hypoxia_stress	proliferation			-0.112595090990909	NeoTRIP empirical calibration
+residual_corr	apoptosis	proliferation			-0.0310961989049299	NeoTRIP empirical calibration
+residual_corr	immune_interferon	stromal_emt			0.0357160954019469	NeoTRIP empirical calibration
+residual_corr	proliferation	stromal_emt			-0.224994891303051	NeoTRIP empirical calibration
+residual_corr	stromal_emt	stromal_emt			1	NeoTRIP empirical calibration
+residual_corr	dna_repair	stromal_emt			0.0979857760282043	NeoTRIP empirical calibration
+residual_corr	hypoxia_stress	stromal_emt			0.692704989688932	NeoTRIP empirical calibration
+residual_corr	apoptosis	stromal_emt			0.544138739726087	NeoTRIP empirical calibration
+residual_corr	immune_interferon	dna_repair			0.022921436054408	NeoTRIP empirical calibration
+residual_corr	proliferation	dna_repair			0.605592840741013	NeoTRIP empirical calibration
+residual_corr	stromal_emt	dna_repair			0.0979857760282043	NeoTRIP empirical calibration
+residual_corr	dna_repair	dna_repair			1	NeoTRIP empirical calibration
+residual_corr	hypoxia_stress	dna_repair			0.297678172438121	NeoTRIP empirical calibration
+residual_corr	apoptosis	dna_repair			0.274389273761796	NeoTRIP empirical calibration
+residual_corr	immune_interferon	hypoxia_stress			-0.00552037595324269	NeoTRIP empirical calibration
+residual_corr	proliferation	hypoxia_stress			-0.112595090990909	NeoTRIP empirical calibration
+residual_corr	stromal_emt	hypoxia_stress			0.692704989688932	NeoTRIP empirical calibration
+residual_corr	dna_repair	hypoxia_stress			0.297678172438121	NeoTRIP empirical calibration
+residual_corr	hypoxia_stress	hypoxia_stress			1	NeoTRIP empirical calibration
+residual_corr	apoptosis	hypoxia_stress			0.464015442690316	NeoTRIP empirical calibration
+residual_corr	immune_interferon	apoptosis			0.575748843638386	NeoTRIP empirical calibration
+residual_corr	proliferation	apoptosis			-0.0310961989049299	NeoTRIP empirical calibration
+residual_corr	stromal_emt	apoptosis			0.544138739726087	NeoTRIP empirical calibration
+residual_corr	dna_repair	apoptosis			0.274389273761796	NeoTRIP empirical calibration
+residual_corr	hypoxia_stress	apoptosis			0.464015442690316	NeoTRIP empirical calibration
+residual_corr	apoptosis	apoptosis			1	NeoTRIP empirical calibration
+coefficients	intercept	delta_immune_interferon			0.0340918601378923	NeoTRIP conditional change with assumed shrinkage
+coefficients	arm	delta_immune_interferon			0.000119600664315097	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_interferon	delta_immune_interferon			-0.0173789517659458	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_proliferation	delta_immune_interferon			0.00577849362953466	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_emt	delta_immune_interferon			-0.00399091057487606	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_dna_repair	delta_immune_interferon			0.000531402726649565	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_hypoxia_stress	delta_immune_interferon			0.0101076022260367	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_apoptosis	delta_immune_interferon			-0.00520152862385971	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_cancer_epithelial	delta_immune_interferon			0.00968650377904361	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_fraction	delta_immune_interferon			-0.0036104170007667	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_fraction	delta_immune_interferon			0.00122795493538237	NeoTRIP conditional change with assumed shrinkage
+coefficients	intercept	delta_proliferation			-0.0580018713943998	NeoTRIP conditional change with assumed shrinkage
+coefficients	arm	delta_proliferation			-0.00111638902908505	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_interferon	delta_proliferation			0.0053499409819974	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_proliferation	delta_proliferation			-0.0212725929648716	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_emt	delta_proliferation			-0.00881036886087442	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_dna_repair	delta_proliferation			-0.00725335819343847	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_hypoxia_stress	delta_proliferation			0.00489072890269139	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_apoptosis	delta_proliferation			0.00321543383899113	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_cancer_epithelial	delta_proliferation			0.000306563619669154	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_fraction	delta_proliferation			0.00546246631741225	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_fraction	delta_proliferation			-0.00546517304355087	NeoTRIP conditional change with assumed shrinkage
+coefficients	intercept	delta_stromal_emt			0.0135298395947657	NeoTRIP conditional change with assumed shrinkage
+coefficients	arm	delta_stromal_emt			0.00127444849501284	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_interferon	delta_stromal_emt			-0.00239276840927607	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_proliferation	delta_stromal_emt			0.00409605730640557	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_emt	delta_stromal_emt			-0.0109873402698091	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_dna_repair	delta_stromal_emt			0.00257956976175026	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_hypoxia_stress	delta_stromal_emt			-0.00292573163336901	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_apoptosis	delta_stromal_emt			-0.00873023400283908	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_cancer_epithelial	delta_stromal_emt			-0.00241767071982334	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_fraction	delta_stromal_emt			0.00229612640294196	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_fraction	delta_stromal_emt			0.00063068660353476	NeoTRIP conditional change with assumed shrinkage
+coefficients	intercept	delta_dna_repair			-0.0135129982214734	NeoTRIP conditional change with assumed shrinkage
+coefficients	arm	delta_dna_repair			0.000529435615959496	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_interferon	delta_dna_repair			0.00268328243861333	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_proliferation	delta_dna_repair			-0.000719071928381594	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_emt	delta_dna_repair			-0.00122280517532188	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_dna_repair	delta_dna_repair			-0.00693759924587039	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_hypoxia_stress	delta_dna_repair			0.000528857531959483	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_apoptosis	delta_dna_repair			-2.88920928629951e-06	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_cancer_epithelial	delta_dna_repair			-0.000122582758611403	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_fraction	delta_dna_repair			0.00161710879696447	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_fraction	delta_dna_repair			-0.0021899961965707	NeoTRIP conditional change with assumed shrinkage
+coefficients	intercept	delta_hypoxia_stress			-0.0032609552671177	NeoTRIP conditional change with assumed shrinkage
+coefficients	arm	delta_hypoxia_stress			0.000299886802705538	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_interferon	delta_hypoxia_stress			-0.000906867267284436	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_proliferation	delta_hypoxia_stress			0.00209104855923209	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_emt	delta_hypoxia_stress			-0.000266015230699424	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_dna_repair	delta_hypoxia_stress			0.00038993928125333	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_hypoxia_stress	delta_hypoxia_stress			-0.00967368849102789	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_apoptosis	delta_hypoxia_stress			-0.00351820674064393	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_cancer_epithelial	delta_hypoxia_stress			-0.00107213884601336	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_fraction	delta_hypoxia_stress			0.00093712553107749	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_fraction	delta_hypoxia_stress			0.00202212549354434	NeoTRIP conditional change with assumed shrinkage
+coefficients	intercept	delta_apoptosis			0.0125810155920775	NeoTRIP conditional change with assumed shrinkage
+coefficients	arm	delta_apoptosis			0.000679840937481252	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_interferon	delta_apoptosis			0.000477355261691359	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_proliferation	delta_apoptosis			0.00404081756489357	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_emt	delta_apoptosis			-0.00125862947368686	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_dna_repair	delta_apoptosis			2.6776508209394e-06	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_hypoxia_stress	delta_apoptosis			0.00230407047732371	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_apoptosis	delta_apoptosis			-0.00875453086056075	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_cancer_epithelial	delta_apoptosis			0.00241730511184007	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_stromal_fraction	delta_apoptosis			-0.000570480661080265	NeoTRIP conditional change with assumed shrinkage
+coefficients	baseline_immune_fraction	delta_apoptosis			-0.00121524573915944	NeoTRIP conditional change with assumed shrinkage
+frozen_residual_sd	immune_interferon			0.030940825137632		NeoTRIP empirical calibration
+frozen_residual_sd	proliferation			0.0354472908283507		NeoTRIP empirical calibration
+frozen_residual_sd	stromal_emt			0.0273447322239039		NeoTRIP empirical calibration
+frozen_residual_sd	dna_repair			0.0133533229349496		NeoTRIP empirical calibration
+frozen_residual_sd	hypoxia_stress			0.0165989384960511		NeoTRIP empirical calibration
+frozen_residual_sd	apoptosis			0.0126809941157899		NeoTRIP empirical calibration
+predictable_design_scaling	arm		0.473333333333333	0.500961045072458		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_immune_interferon		0.252340030955396	0.0445320368014132		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_proliferation		0.267226925566343	0.0357106555837197		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_stromal_emt		0.238520460109751	0.0378809635180721		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_dna_repair		0.254473773284658	0.0120835472861409		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_hypoxia_stress		0.181707257731232	0.0199808731245344		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_apoptosis		0.237145210001405	0.016174956234733		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_cancer_epithelial		39.6138958368526	13.0161690188482		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_stromal_fraction		25.2007451328397	9.31846133446553		NeoTRIP empirical calibration
+predictable_design_scaling	baseline_immune_fraction		26.0877248986988	16.2026494249286		NeoTRIP empirical calibration
+expression_gene_count	immune_interferon				200	Frozen Hallmark and TPM data with assumed background size
+expression_gene_count	proliferation				200	Frozen Hallmark and TPM data with assumed background size
+expression_gene_count	stromal_emt				200	Frozen Hallmark and TPM data with assumed background size
+expression_gene_count	dna_repair				150	Frozen Hallmark and TPM data with assumed background size
+expression_gene_count	hypoxia_stress				198	Frozen Hallmark and TPM data with assumed background size
+expression_gene_count	apoptosis				160	Frozen Hallmark and TPM data with assumed background size
+expression_gene_count	all				1408	Frozen Hallmark and TPM data with assumed background size
+expression_gene_count	background				400	Frozen Hallmark and TPM data with assumed background size
+compartment_axis_loading	malignant	immune_interferon			0	Assumed simulation parameter
+compartment_axis_loading	immune	immune_interferon			1	Assumed simulation parameter
+compartment_axis_loading	stromal	immune_interferon			0.1	Assumed simulation parameter
+compartment_axis_loading	normal	immune_interferon			0	Assumed simulation parameter
+compartment_axis_loading	malignant	proliferation			1	Assumed simulation parameter
+compartment_axis_loading	immune	proliferation			0.2	Assumed simulation parameter
+compartment_axis_loading	stromal	proliferation			0	Assumed simulation parameter
+compartment_axis_loading	normal	proliferation			0.1	Assumed simulation parameter
+compartment_axis_loading	malignant	stromal_emt			0	Assumed simulation parameter
+compartment_axis_loading	immune	stromal_emt			0.1	Assumed simulation parameter
+compartment_axis_loading	stromal	stromal_emt			1	Assumed simulation parameter
+compartment_axis_loading	normal	stromal_emt			0	Assumed simulation parameter
+compartment_axis_loading	malignant	dna_repair			0.7	Assumed simulation parameter
+compartment_axis_loading	immune	dna_repair			0.2	Assumed simulation parameter
+compartment_axis_loading	stromal	dna_repair			0	Assumed simulation parameter
+compartment_axis_loading	normal	dna_repair			0.1	Assumed simulation parameter
+compartment_axis_loading	malignant	hypoxia_stress			0.5	Assumed simulation parameter
+compartment_axis_loading	immune	hypoxia_stress			0.2	Assumed simulation parameter
+compartment_axis_loading	stromal	hypoxia_stress			0.8	Assumed simulation parameter
+compartment_axis_loading	normal	hypoxia_stress			0	Assumed simulation parameter
+compartment_axis_loading	malignant	apoptosis			0.3	Assumed simulation parameter
+compartment_axis_loading	immune	apoptosis			0.3	Assumed simulation parameter
+compartment_axis_loading	stromal	apoptosis			0.4	Assumed simulation parameter
+compartment_axis_loading	normal	apoptosis			0.1	Assumed simulation parameter
+TPM_mean_floor	all				0.01	Assumed simulation parameter

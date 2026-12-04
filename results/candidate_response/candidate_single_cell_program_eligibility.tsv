@@ -1,0 +1,19 @@
+cohort	compartment	target	n_pairs	n_measured	n_detected	minimum	eligible	genes	reason
+GSE263995	stromal	meiotic_cohesin	2	9	7	8	FALSE	STAG3,REC8,SMC1B,SYCP2,SYCP3,MSH4,MSH5	Detected genes below coverage threshold
+GSE263995	stromal	homologous_recombination	2	10	10	8	FALSE	BRCA1,BRCA2,PALB2,RAD51,RAD51B,RAD51C,RAD51D,BRIP1,ATM,CHEK2	Effectively constant UCell or pseudobulk score
+GSE263995	stromal	somatic_cohesin	2	3	3	3	FALSE	STAG2,RAD21,SMC1A	Effectively constant UCell or pseudobulk score
+GSE263995	epithelial	meiotic_cohesin	1	9	8	8	FALSE	HORMAD2,STAG3,REC8,SMC1B,SYCP2,SYCP3,MSH4,MSH5	Effectively constant UCell or pseudobulk score
+GSE263995	epithelial	homologous_recombination	1	10	10	8	FALSE	BRCA1,BRCA2,PALB2,RAD51,RAD51B,RAD51C,RAD51D,BRIP1,ATM,CHEK2	Effectively constant UCell or pseudobulk score
+GSE263995	epithelial	somatic_cohesin	1	3	3	3	TRUE	STAG2,RAD21,SMC1A	Eligible
+GSE263995	other	meiotic_cohesin	2	9	7	8	FALSE	STAG3,REC8,SMC1B,SYCP2,SYCP3,MSH4,MSH5	Detected genes below coverage threshold
+GSE263995	other	homologous_recombination	2	10	10	8	FALSE	BRCA1,BRCA2,PALB2,RAD51,RAD51B,RAD51C,RAD51D,BRIP1,ATM,CHEK2	Effectively constant UCell or pseudobulk score
+GSE263995	other	somatic_cohesin	2	3	3	3	FALSE	STAG2,RAD21,SMC1A	Effectively constant UCell or pseudobulk score
+GSE263995	immune	meiotic_cohesin	3	9	9	8	FALSE	HORMAD1,HORMAD2,STAG3,REC8,SMC1B,SYCP2,SYCP3,MSH4,MSH5	Effectively constant UCell or pseudobulk score
+GSE263995	immune	homologous_recombination	3	10	10	8	TRUE	BRCA1,BRCA2,PALB2,RAD51,RAD51B,RAD51C,RAD51D,BRIP1,ATM,CHEK2	Eligible
+GSE263995	immune	somatic_cohesin	3	3	3	3	TRUE	STAG2,RAD21,SMC1A	Eligible
+BioKey	Immune subset	meiotic_cohesin	7	8	7	8	FALSE	HORMAD1,STAG3,REC8,SMC1B,SYCP2,SYCP3,MSH5	Detected genes below coverage threshold
+BioKey	Immune subset	homologous_recombination	7	10	10	8	FALSE	BRCA1,BRCA2,PALB2,RAD51,RAD51B,RAD51C,RAD51D,BRIP1,ATM,CHEK2	Effectively constant UCell or pseudobulk score
+BioKey	Immune subset	somatic_cohesin	7	3	3	3	TRUE	STAG2,RAD21,SMC1A	Eligible
+BioKey	Stromal fibroblasts	meiotic_cohesin	1	8	4	8	FALSE	STAG3,REC8,SYCP2,MSH5	Detected genes below coverage threshold
+BioKey	Stromal fibroblasts	homologous_recombination	1	10	10	8	FALSE	BRCA1,BRCA2,PALB2,RAD51,RAD51B,RAD51C,RAD51D,BRIP1,ATM,CHEK2	Effectively constant UCell or pseudobulk score
+BioKey	Stromal fibroblasts	somatic_cohesin	1	3	3	3	FALSE	STAG2,RAD21,SMC1A	Effectively constant UCell or pseudobulk score

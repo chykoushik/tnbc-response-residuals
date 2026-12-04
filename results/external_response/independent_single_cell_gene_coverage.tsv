@@ -1,0 +1,7 @@
+axis	original_genes	matched_genes	coverage_fraction	eligible	missing_genes
+apoptosis	161	158	0.981366459627329	TRUE	F2,GPX1,IFNB1
+dna_repair	150	150	1	TRUE	
+hypoxia_stress	200	194	0.97	TRUE	ALDOB,BRS3,GAPDHS,IGFBP1,LALBA,PKLR
+immune_interferon	200	198	0.99	TRUE	RIGI,TMT1B
+proliferation	200	200	1	TRUE	
+stromal_emt	200	200	1	TRUE	

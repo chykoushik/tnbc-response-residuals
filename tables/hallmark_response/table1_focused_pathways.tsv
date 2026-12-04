@@ -1,0 +1,13 @@
+Model	Pathway	Adjustment	Patients	OR_and_95CI	P	FDR_new_family
+Marginal	Stromal Emt	Arm, matching baseline scores, baseline composition and composition changes	150	1.44 (0.77 to 2.68)	0.251	
+Marginal	Hypoxia Stress	Arm, matching baseline scores, baseline composition and composition changes	150	1.84 (1.11 to 3.04)	0.0178	
+Marginal	Apoptosis	Arm, matching baseline scores, baseline composition and composition changes	150	1.42 (0.89 to 2.27)	0.145	
+Six pathways	Stromal Emt	Arm, matching baseline scores and composition changes	150	0.97 (0.41 to 2.26)	0.937	
+Six pathways	Hypoxia Stress	Arm, matching baseline scores and composition changes	150	2.35 (1.10 to 4.99)	0.0269	
+Six pathways	Apoptosis	Arm, matching baseline scores and composition changes	150	0.92 (0.39 to 2.17)	0.855	
+hypoxia_emt	Hypoxia Stress	Arm, matching baseline scores, baseline composition and composition changes	150	2.19 (1.11 to 4.30)	0.0229	0.113
+hypoxia_emt	Stromal Emt	Arm, matching baseline scores, baseline composition and composition changes	150	0.72 (0.31 to 1.68)	0.444	0.622
+hypoxia_emt_apoptosis	Hypoxia Stress	Arm, matching baseline scores, baseline composition and composition changes	150	2.11 (1.05 to 4.22)	0.035	0.113
+hypoxia_emt_apoptosis	Stromal Emt	Arm, matching baseline scores, baseline composition and composition changes	150	0.70 (0.29 to 1.72)	0.441	0.622
+hypoxia_emt_apoptosis	Apoptosis	Arm, matching baseline scores, baseline composition and composition changes	150	1.14 (0.63 to 2.07)	0.667	0.778
+hypoxia_shared	Hypoxia Stress	Arm, matching baseline scores, baseline composition and composition changes	150	1.96 (1.01 to 3.83)	0.0483	0.113

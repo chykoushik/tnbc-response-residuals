@@ -1,0 +1,7 @@
+axis	frozen_OR	frozen_p	frozen_adjusted_p	comparison_OR	comparison_p	comparison_adjusted_p	frozen_adjustment	comparison_adjustment
+immune_interferon	1.55513116593652	0.0648323981821264	0.388994389092759	1.36450487571482	0.235119689917737	1	Arm, pathway baseline and three composition changes	Arm, pathway baseline, three baseline composition fractions and their changes
+proliferation	0.69511964157853	0.0844623940821593	0.506774364492956	1.00532104994593	0.983953019289459	1	Arm, pathway baseline and three composition changes	Arm, pathway baseline, three baseline composition fractions and their changes
+stromal_emt	1.36953543785476	0.198591084041206	1	1.43980617686993	0.25124702925758	1	Arm, pathway baseline and three composition changes	Arm, pathway baseline, three baseline composition fractions and their changes
+dna_repair	0.937712755454825	0.739098865916011	1	1.13697943548458	0.551092808668376	1	Arm, pathway baseline and three composition changes	Arm, pathway baseline, three baseline composition fractions and their changes
+hypoxia_stress	1.55045267743628	0.0412236193673218	0.247341716203931	1.83744191233462	0.0178322628851356	0.106993577310813	Arm, pathway baseline and three composition changes	Arm, pathway baseline, three baseline composition fractions and their changes
+apoptosis	1.48072862324261	0.0720309693395379	0.432185816037228	1.41730573971091	0.145447723153602	0.872686338921611	Arm, pathway baseline and three composition changes	Arm, pathway baseline, three baseline composition fractions and their changes

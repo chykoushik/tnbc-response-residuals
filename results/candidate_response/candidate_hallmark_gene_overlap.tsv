@@ -1,0 +1,22 @@
+program	hallmark	n	shared
+meiotic_cohesin	E2F_TARGETS	0	
+homologous_recombination	E2F_TARGETS	4	BRCA1,BRCA2,RAD51C,CHEK2
+somatic_cohesin	E2F_TARGETS	2	RAD21,SMC1A
+meiotic_cohesin	DNA_REPAIR	0	
+homologous_recombination	DNA_REPAIR	1	RAD51
+somatic_cohesin	DNA_REPAIR	0	
+meiotic_cohesin	G2M_CHECKPOINT	0	
+homologous_recombination	G2M_CHECKPOINT	1	BRCA2
+somatic_cohesin	G2M_CHECKPOINT	2	RAD21,SMC1A
+meiotic_cohesin	INTERFERON_GAMMA_RESPONSE	0	
+homologous_recombination	INTERFERON_GAMMA_RESPONSE	0	
+somatic_cohesin	INTERFERON_GAMMA_RESPONSE	0	
+meiotic_cohesin	APOPTOSIS	0	
+homologous_recombination	APOPTOSIS	1	BRCA1
+somatic_cohesin	APOPTOSIS	0	
+meiotic_cohesin	EPITHELIAL_MESENCHYMAL_TRANSITION	0	
+homologous_recombination	EPITHELIAL_MESENCHYMAL_TRANSITION	0	
+somatic_cohesin	EPITHELIAL_MESENCHYMAL_TRANSITION	0	
+meiotic_cohesin	HYPOXIA	0	
+homologous_recombination	HYPOXIA	0	
+somatic_cohesin	HYPOXIA	0	

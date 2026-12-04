@@ -1,0 +1,5 @@
+cohort	compartment	target	pairs	median_pseudobulk	median_ucell	same_direction
+GSE263995	epithelial	somatic_cohesin	1	0.00133942161339429	-0.00923453493546955	0
+GSE263995	immune	homologous_recombination	3	-0.000705342973020606	0	1
+GSE263995	immune	somatic_cohesin	3	-0.00279112129625558	-0.0210836671117045	2
+BioKey	Immune subset	somatic_cohesin	7	-0.00104288880198156	0	4

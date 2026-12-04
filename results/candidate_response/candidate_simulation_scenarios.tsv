@@ -1,0 +1,8 @@
+scenario	log_or	genes	replicates	folds	rank_scoring	standardized_scoring
+null	0	9,10,3	500	5	Empirical NeoTRIP background CDF	Split specific baseline gene scaling
+moderate	0.405465108108164	9,10,3	500	5	Empirical NeoTRIP background CDF	Split specific baseline gene scaling
+strong	0.693147180559945	9,10,3	500	5	Empirical NeoTRIP background CDF	Split specific baseline gene scaling
+composition	0	9,10,3	500	5	Empirical NeoTRIP background CDF	Split specific baseline gene scaling
+proliferation	0	9,10,3	500	5	Empirical NeoTRIP background CDF	Split specific baseline gene scaling
+dominant_gene	0.405465108108164	9,10,3	500	5	Empirical NeoTRIP background CDF	Split specific baseline gene scaling
+weak_members	0.405465108108164	9,10,3	500	5	Empirical NeoTRIP background CDF	Split specific baseline gene scaling

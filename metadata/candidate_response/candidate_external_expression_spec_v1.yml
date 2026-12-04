@@ -1,0 +1,12 @@
+created: 2026-12-04
+status: internally specified exploratory analysis
+datasets: [GSE263995, BioKey, GSE122630, NeoTRIP]
+minimum_cells_per_paired_compartment_visit: 50
+coverage: Inherit candidate membership and minimum gene counts
+detection: Positive raw count conditional on feature presence
+pseudobulk: TMM log CPM and centered ranks
+single_cell_score: UCell with 1500 maximum ranks and average ties
+external_bulk: Common available approved HGNC expression universe with visit T1 and T2
+compartment_allocation: Reconstruct existing InstaPrism estimates and apply symmetric mixture decomposition
+limitations: Descriptive evidence without external clinical validation; broad epithelial annotation does not establish malignancy
+seed: null

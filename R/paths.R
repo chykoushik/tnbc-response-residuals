@@ -1,4 +1,7 @@
-root <- "D:/TNBC-ResponseResiduals"
+if (!file.exists("config/project.yml") || !file.exists("renv.lock")) {
+  stop("Start R from the project root", call. = FALSE)
+}
+root <- normalizePath(".", winslash = "/", mustWork = TRUE)
 path <- function(...) file.path(root, ...)
 utc_now <- function() format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
 read_tsv <- function(file) {

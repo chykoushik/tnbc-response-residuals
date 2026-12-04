@@ -1,0 +1,25 @@
+axis	model	n	events	converged	rank	columns	separation	warnings
+immune_interferon	M0	150	63	TRUE	9	9	FALSE	
+immune_interferon	M1	150	63	TRUE	10	10	FALSE	
+immune_interferon	M2	150	63	TRUE	10	10	FALSE	
+immune_interferon	M3	150	63	TRUE	10	10	FALSE	
+proliferation	M0	150	63	TRUE	9	9	FALSE	
+proliferation	M1	150	63	TRUE	10	10	FALSE	
+proliferation	M2	150	63	TRUE	10	10	FALSE	
+proliferation	M3	150	63	TRUE	10	10	FALSE	
+stromal_emt	M0	150	63	TRUE	9	9	FALSE	
+stromal_emt	M1	150	63	TRUE	10	10	FALSE	
+stromal_emt	M2	150	63	TRUE	10	10	FALSE	
+stromal_emt	M3	150	63	TRUE	10	10	FALSE	
+dna_repair	M0	150	63	TRUE	9	9	FALSE	
+dna_repair	M1	150	63	TRUE	10	10	FALSE	
+dna_repair	M2	150	63	TRUE	10	10	FALSE	
+dna_repair	M3	150	63	TRUE	10	10	FALSE	
+hypoxia_stress	M0	150	63	TRUE	9	9	FALSE	
+hypoxia_stress	M1	150	63	TRUE	10	10	FALSE	
+hypoxia_stress	M2	150	63	TRUE	10	10	FALSE	
+hypoxia_stress	M3	150	63	TRUE	10	10	FALSE	
+apoptosis	M0	150	63	TRUE	9	9	FALSE	
+apoptosis	M1	150	63	TRUE	10	10	FALSE	
+apoptosis	M2	150	63	TRUE	10	10	FALSE	
+apoptosis	M3	150	63	TRUE	10	10	FALSE	

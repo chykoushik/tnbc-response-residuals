@@ -1,0 +1,25 @@
+target	type	edinburgh_n	neotrip_n	edinburgh_increases	neotrip_increases	edinburgh_median	neotrip_median	direction_agrees
+meiotic_cohesin	common universe rank score	12	150	7	36	0.00956249604855539	-0.0396606499336157	FALSE
+homologous_recombination	common universe rank score	12	150	9	31	0.0125513752766361	-0.0332532405943725	FALSE
+somatic_cohesin	common universe rank score	12	150	6	25	0.004255677748283	-0.0176442084860743	FALSE
+HORMAD1	gene direction across platforms	12	150	7	45	2.5	-1.92040018669003	FALSE
+STAG3	gene direction across platforms	12	150	6	70	0	-0.120581268505023	FALSE
+REC8	gene direction across platforms	12	150	7	95	4.5	1.56662274790506	TRUE
+SMC1B	gene direction across platforms	12	150	5	30	0	-0.365893754741941	FALSE
+SYCP2	gene direction across platforms	12	150	7	26	7.5	-5.838271	FALSE
+SYCP3	gene direction across platforms	12	150	2	72	0	0	TRUE
+MSH4	gene direction across platforms	12	150	6	82	-1	0.0287117019744215	FALSE
+MSH5	gene direction across platforms	12	150	7	29	3.5	-5.34779	FALSE
+BRCA1	gene direction across platforms	12	150	8	45	19	-1.65050337529862	FALSE
+BRCA2	gene direction across platforms	12	150	9	48	61.5	-0.841378806748055	FALSE
+PALB2	gene direction across platforms	12	150	4	51	-18	-1.36919912117285	TRUE
+RAD51	gene direction across platforms	12	150	8	24	25.5	-3.59521837660771	FALSE
+RAD51B	gene direction across platforms	12	150	6	90	-0.5	3.268587	FALSE
+RAD51C	gene direction across platforms	12	150	6	50	4.5	-3.5319615129475	FALSE
+RAD51D	gene direction across platforms	12	150	5	83	-1	0.8278285	FALSE
+BRIP1	gene direction across platforms	12	150	8	29	31	-4.05940793959206	FALSE
+ATM	gene direction across platforms	12	150	7	108	24	27.9167203901757	TRUE
+CHEK2	gene direction across platforms	12	150	7	41	3.5	-2.721716	FALSE
+STAG2	gene direction across platforms	12	150	8	55	37.5	-2.50511324940395	FALSE
+RAD21	gene direction across platforms	12	150	8	22	357	-26.4026155	FALSE
+SMC1A	gene direction across platforms	12	150	6	31	-31.5	-13.1896293271169	TRUE

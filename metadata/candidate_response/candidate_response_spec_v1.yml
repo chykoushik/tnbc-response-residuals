@@ -1,0 +1,10 @@
+created: 2026-12-04
+status: internally specified exploratory analysis
+eligibility: Inherited from frozen candidate expression specification and eligibility tables
+model: Gaussian ridge using frozen Stage 4 outer and inner folds and lambda.1se
+seed: 319641
+clinical_model: Logistic pCR with matching baseline arm baseline composition composition change and E2F at baseline and change
+composition: Three fractions scaled per ten percentage points with normal epithelial reference
+multiplicity: BH and Bonferroni within gene and program families separately for residual and conventional scores
+sensitivity: Composition E2F G2M DNA repair secondary score and gene omission
+interpretation: Adjusted associations are exploratory and do not establish causal response mechanisms

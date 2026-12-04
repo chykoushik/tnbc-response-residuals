@@ -1,0 +1,5 @@
+accession	contrast	profiled_patients	samples	paired_patients	verified_TNBC_pCR_pairs	subtype_and_endpoint_missing
+GSE122630	T1 T2	34	95	12	0	12
+GSE122630	T1 T3	34	95	24	0	24
+GSE122630	T1 T4	34	95	25	0	25
+GSE260693	Baseline to surgery	54	73	19		

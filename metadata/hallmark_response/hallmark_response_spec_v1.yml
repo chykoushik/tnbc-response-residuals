@@ -1,0 +1,36 @@
+phase: 4
+version: v1
+date: '2026-12-02'
+role: Exploratory composition aware analysis of the original 150 paired patients
+hallmark:
+  release: 2026.1.Hs
+  cache: external/cache/R/msigdbr/msigdb.2026.1.Hs.H.rds
+  minimum_matched: 20
+  minimum_fraction: 0.80
+  frozen_score_tolerance: 1.0e-10
+  scoring: Original HGNC symbols and signed ComBat values with minimum tie ranks and centered directed singscore
+  expected_response: Reuse the frozen six residuals and use Gaussian ridge with the frozen ten outer and ten inner folds for additional pathways
+  predictors: Original Stage 4 predictors plus the target baseline score for each additional pathway
+  predictor_extension: Post hoc modelling decision made before new outcome fits
+  standardization: Training based with lambda.1se
+  clustering: Pearson residual correlation with distance one minus correlation and average linkage cut at height 0.5
+  overlap: Jaccard and overlap coefficient on full gene memberships
+outcomes:
+  main: Logistic pCR models with pooled SD scaling and ordinary two sided Wald tests and intervals
+  covariates: Arm and matching baseline scores with three baseline fractions and three composition changes
+  composition_reference: Normal epithelial
+  hallmarks_fdr: Separate Benjamini Hochberg families for residual and baseline adjusted D1C2 effects across all eligible pathways
+  focused_fdr: One Benjamini Hochberg family of seven new coefficients from the two pathway, three pathway and shared component models
+  shared_component: First principal component of standardized EMT and apoptosis residuals oriented toward EMT
+  interaction_fdr: Benjamini Hochberg across six residual by arm Wald tests
+  endpoints: Verify matched RCB and EFS locally before any modelling
+  endpoints_fdr: Benjamini Hochberg within each endpoint representation if available
+compartments:
+  bulk: Use Phase 2 allocation on saved InstaPrism fit and the same pathway coverage rule as bulk
+  minimum_fraction_at_both_visits: 0.01
+  single_cell: Stage 9 UCell and pseudobulk with at least 50 cells at both visits
+  representative_rule: At most one additional pathway per focus cluster by mapped single cell coverage then residual correlation to focus pathways then alphabetic order
+interpretation:
+  - Keep original evidence gates and distinguish exploratory associations from causal effects
+  - Distinguish observed pathway changes from deviations from expected change
+  - Interpret compartment scores as descriptive with attention to score agreement and sample size

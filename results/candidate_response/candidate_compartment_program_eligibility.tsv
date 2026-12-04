@@ -1,0 +1,4 @@
+program	eligible	genes	included	omitted
+meiotic_cohesin	TRUE	8	HORMAD1,STAG3,REC8,SMC1B,SYCP2,SYCP3,MSH4,MSH5	HORMAD2
+homologous_recombination	TRUE	10	BRCA1,BRCA2,PALB2,RAD51,RAD51B,RAD51C,RAD51D,BRIP1,ATM,CHEK2	
+somatic_cohesin	FALSE	1	RAD21	STAG2,SMC1A

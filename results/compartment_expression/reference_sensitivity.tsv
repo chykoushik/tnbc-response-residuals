@@ -1,0 +1,17 @@
+sensitivity	result	compartment	axis	measure	method	retained_genes	correlation	RMSE	OR	p	lower	upper	adjusted_p	warnings
+reference_perturbation	composition	Cancer_Epithelial		fraction		16490	0.99922393325483	0.00991319179150497						
+reference_perturbation	composition	immune		fraction		16490	0.999897057202656	0.00299409512413023						
+reference_perturbation	composition	stromal		fraction		16490	0.99973198156566	0.00469868231520978						
+reference_perturbation	composition	Normal_Epithelial		fraction		16490	0.993003259954351	0.00668772221898303						
+reference_perturbation	outcome_association	bulk	immune_interferon	sample score	baseline_adjusted_change	16490	1	0	1.66725781425254	0.168850377124938	0.804937892261267	3.45337031081637	1	
+reference_perturbation	outcome_association	bulk	immune_interferon	sample score	cross_fitted_residual	16490	1	0	1.38084360695815	0.216517916012495	0.827721550299162	2.30358756056074	1	
+reference_perturbation	outcome_association	bulk	apoptosis	sample score	baseline_adjusted_change	16490	1	0	1.81214705437646	0.105440634512287	0.882327870645026	3.72183295568415	0.632643807073719	
+reference_perturbation	outcome_association	bulk	apoptosis	sample score	cross_fitted_residual	16490	1	0	1.40918606969802	0.152419416172739	0.880926678811675	2.25422322514934	0.914516497036433	
+reference_perturbation	outcome_association	Cancer_Epithelial	immune_interferon	sample score	baseline_adjusted_change	16490	0.999332481029604	0.00185025045162494	1.29921052397923	0.347505764439693	0.752503017578165	2.24311125163434	1	
+reference_perturbation	outcome_association	Cancer_Epithelial	immune_interferon	sample score	cross_fitted_residual	16490	0.999332481029604	0.00185025045162494	1.19341081366094	0.422283838324281	0.774882725775697	1.83799344441074	1	
+reference_perturbation	outcome_association	Cancer_Epithelial	apoptosis	sample score	baseline_adjusted_change	16490	0.996553103498989	0.00141377287515293	1.24934353741271	0.372132171622662	0.76623433506186	2.03705211715536	1	
+reference_perturbation	outcome_association	Cancer_Epithelial	apoptosis	sample score	cross_fitted_residual	16490	0.996553103498989	0.00141377287515293	1.18628328406076	0.412427215579461	0.788466357174518	1.78481683744243	1	
+reference_perturbation	outcome_association	immune	immune_interferon	sample score	baseline_adjusted_change	16490	0.999647471900311	0.00091986471000153	1.45595346608617	0.196532760509642	0.823295230978422	2.57477562804428	1	
+reference_perturbation	outcome_association	immune	immune_interferon	sample score	cross_fitted_residual	16490	0.999647471900311	0.00091986471000153	1.30805914635127	0.218352376752565	0.852952021791207	2.00599645307138	1	
+reference_perturbation	outcome_association	immune	apoptosis	sample score	baseline_adjusted_change	16490	0.99916613856471	0.000734470729572482	1.45204452598087	0.194605527765473	0.826452174278334	2.55118610737773	1	
+reference_perturbation	outcome_association	immune	apoptosis	sample score	cross_fitted_residual	16490	0.99916613856471	0.000734470729572482	1.31990376656809	0.219466695403866	0.847502749794574	2.05562277340447	1	

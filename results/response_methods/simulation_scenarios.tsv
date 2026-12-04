@@ -1,0 +1,10 @@
+id	mode	OR	predict	latent	eb	ef	rho	deconv	shift	repetitions	first_seed
+null_clean	score	1	1	1	0.15	0.15	0	0.05	1	1000	739642
+null_noisy	score	1	1	1	0.6	0.8	0.65	0.25	1.4	1000	749642
+weak	score	1.25	1	1	0.25	0.35	0.3	0.1	1	1000	759642
+moderate	score	1.5	1	1	0.25	0.35	0.3	0.1	1	1000	769642
+strong	score	2	1	1	0.25	0.35	0.3	0.1	1	1000	779642
+predictable	score	1.5	1.6	0.65	0.6	0.8	0.65	0.25	1.4	1000	789642
+unpredictable	score	1.5	0.45	1.35	0.55	0.2	0	0.05	0.6	1000	799642
+expression_null	expression	1	1	1	0.25	0.35	0.3	0.1	1	250	809642
+expression_mixed	expression	1.5	1	1	0.25	0.35	0.3	0.1	1	250	819642

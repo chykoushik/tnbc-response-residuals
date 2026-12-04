@@ -1,0 +1,25 @@
+axis	broad_compartment	paired_profiles	evaluable_both	direction_agreements	pearson
+HALLMARK_IL6_JAK_STAT3_SIGNALING	epithelial	3	1	1	
+HALLMARK_TGF_BETA_SIGNALING	epithelial	3	1	1	
+apoptosis	epithelial	3	1	0	
+hypoxia_stress	epithelial	3	1	0	
+immune_interferon	epithelial	3	1	0	
+stromal_emt	epithelial	3	1	1	
+HALLMARK_IL6_JAK_STAT3_SIGNALING	immune	3	3	2	-0.163699126323506
+HALLMARK_TGF_BETA_SIGNALING	immune	3	3	3	0.866548595432239
+apoptosis	immune	3	3	2	0.563993130204345
+hypoxia_stress	immune	3	3	3	0.886138298218028
+immune_interferon	immune	3	3	2	0.920654148525378
+stromal_emt	immune	3	3	3	0.74884692055611
+HALLMARK_IL6_JAK_STAT3_SIGNALING	other	3	2	1	
+HALLMARK_TGF_BETA_SIGNALING	other	3	2	1	
+apoptosis	other	3	2	2	
+hypoxia_stress	other	3	2	2	
+immune_interferon	other	3	2	1	
+stromal_emt	other	3	2	2	
+HALLMARK_IL6_JAK_STAT3_SIGNALING	stromal	3	2	1	
+HALLMARK_TGF_BETA_SIGNALING	stromal	3	2	1	
+apoptosis	stromal	3	2	0	
+hypoxia_stress	stromal	3	2	0	
+immune_interferon	stromal	3	2	0	
+stromal_emt	stromal	3	2	2	

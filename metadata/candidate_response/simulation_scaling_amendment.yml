@@ -1,0 +1,8 @@
+created: 2026-12-04
+scope: Standardized expression simulation
+outer_scaling: Estimate gene means and standard deviations from outer training baseline expression
+inner_scaling: Estimate gene means and standard deviations from inner training baseline expression
+visits: Apply identical training baseline parameters at both visits
+simulation_replicates_per_scenario: 500
+seed: 80733
+preserved: [scenarios, gene_sets, generated_data, outcome_model, ridge_grid, rank_results]

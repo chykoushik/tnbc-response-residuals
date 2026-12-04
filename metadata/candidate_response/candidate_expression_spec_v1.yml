@@ -1,0 +1,15 @@
+created: 2026-12-04
+status: internally specified exploratory analysis
+programs:
+  meiotic_cohesin: [HORMAD1, HORMAD2, STAG3, REC8, SMC1B, SYCP2, SYCP3, MSH4, MSH5]
+  homologous_recombination: [BRCA1, BRCA2, PALB2, RAD51, RAD51B, RAD51C, RAD51D, BRIP1, ATM, CHEK2]
+  somatic_cohesin: [STAG2, RAD21, SMC1A]
+minimum_genes: [8, 8, 3]
+variability_tolerance: 1.0e-8
+technical_rule: Unique approved HGNC symbol with finite paired values and baseline standard deviation above tolerance
+primary_score: Centered singscore with positive orientation and minimum ranks
+secondary_score: Equal mean of gene z scores using paired baseline parameters at both visits
+longitudinal_test: Paired t test with two sided confidence interval and Wilcoxon sensitivity
+multiplicity: Separate BH adjustments for genes and primary programs
+interpretation: Adjusted expression does not establish absolute detection or pathway function
+seed: null

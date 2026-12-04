@@ -1,0 +1,5 @@
+compartment	axis	evaluable	direction_agreements	correlation
+epithelial	apoptosis	1	0	
+immune	apoptosis	3	2	0.563993130204345
+epithelial	immune_interferon	1	0	
+immune	immune_interferon	3	2	0.920654148525378

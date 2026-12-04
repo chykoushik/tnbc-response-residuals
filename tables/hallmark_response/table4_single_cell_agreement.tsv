@@ -1,0 +1,25 @@
+Pathway	Compartment	Eligible_pairs	Agreement	Pearson_r
+IL6 JAK STAT3 SIGNALING	epithelial	1	1	NA
+TGF BETA SIGNALING	epithelial	1	1	NA
+Apoptosis	epithelial	1	0	NA
+Hypoxia Stress	epithelial	1	0	NA
+Immune Interferon	epithelial	1	0	NA
+Stromal Emt	epithelial	1	1	NA
+IL6 JAK STAT3 SIGNALING	immune	3	2	-0.164
+TGF BETA SIGNALING	immune	3	3	0.867
+Apoptosis	immune	3	2	0.564
+Hypoxia Stress	immune	3	3	0.886
+Immune Interferon	immune	3	2	0.921
+Stromal Emt	immune	3	3	0.749
+IL6 JAK STAT3 SIGNALING	other	2	1	NA
+TGF BETA SIGNALING	other	2	1	NA
+Apoptosis	other	2	2	NA
+Hypoxia Stress	other	2	2	NA
+Immune Interferon	other	2	1	NA
+Stromal Emt	other	2	2	NA
+IL6 JAK STAT3 SIGNALING	stromal	2	1	NA
+TGF BETA SIGNALING	stromal	2	1	NA
+Apoptosis	stromal	2	0	NA
+Hypoxia Stress	stromal	2	0	NA
+Immune Interferon	stromal	2	0	NA
+Stromal Emt	stromal	2	2	NA

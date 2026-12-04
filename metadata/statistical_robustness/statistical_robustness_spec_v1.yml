@@ -1,0 +1,26 @@
+date: '2026-12-01'
+status: Post hoc statistical extension
+primary_adjustment: Frozen Stage 5 v2
+sensitivity_adjustment: Phase 1 baseline composition expansion
+null_seed: 830301
+null_successes: 10000
+null_statistic: Studentized ordinary logistic residual coefficient
+joint_null: Common outcome vector from arm plus all six baseline scores plus three composition changes
+joint_null_expanded: Same common null plus three baseline composition fractions
+null_attempt_cap: 12000 per test or common outcome family
+pipeline_extra_attempt_cap: 200
+spearman_bootstrap_seed: 830304
+spearman_bootstrap_repetitions: 1000
+batch_model: Add linearly independent baseline and follow up batch indicators to Stage 5 v2 adjustment
+pipeline_seed: 830302
+pipeline_successes: 1000
+pipeline_sampling: Paired patient bootstrap stratified by treatment arm with all copies grouped in outer and inner splits
+pipeline_ridge: Frozen Stage 4 v1 Gaussian ten by ten ridge and lambda.1se
+pipeline_uncertainty_scope: Begins from scores and composition so excludes raw expression and reference estimation
+power_seed: 830303
+power_repetitions: 1000
+power_OR: [1.25, 1.5, 1.56, 1.75, 2, 2.25, 2.5, 3]
+power_expected_prevalence: 0.42
+pca_retention: Fewest components reaching 80 percent cumulative residual variance
+multiplicity: Bonferroni within each six pathway family and each retained component family
+

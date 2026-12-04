@@ -1,0 +1,169 @@
+scenario	compartment	axis	metric	estimate	MCSE
+both	Cancer_Epithelial	apoptosis	bias	-0.00203982631114734	0.00211612859376322
+both	Cancer_Epithelial	apoptosis	RMSE	0.0312018474635644	0.00162948422990788
+both	Cancer_Epithelial	apoptosis	correlation	0.504225512328645	0.0565008674452899
+both	Cancer_Epithelial	apoptosis	direction_agreement	0.7	0.0333800787057725
+both	Cancer_Epithelial	apoptosis	apparent_change_RMSE		
+both	Cancer_Epithelial	apoptosis	fraction_change_RMSE	0.0295276485867971	0.00173523149495166
+both	Cancer_Epithelial	apoptosis	bulk_expression_RMSE	1.790455397874e-18	4.27264777113868e-20
+composition_only	Cancer_Epithelial	apoptosis	bias	0.000945394305357662	5.467857419917e-05
+composition_only	Cancer_Epithelial	apoptosis	RMSE	0.00122686902594693	6.18580743127072e-05
+composition_only	Cancer_Epithelial	apoptosis	correlation		
+composition_only	Cancer_Epithelial	apoptosis	direction_agreement		
+composition_only	Cancer_Epithelial	apoptosis	apparent_change_RMSE	0.00122686902594693	6.18580743127072e-05
+composition_only	Cancer_Epithelial	apoptosis	fraction_change_RMSE	0.00459883562450608	0.000226387113853253
+composition_only	Cancer_Epithelial	apoptosis	bulk_expression_RMSE	1.79795169786032e-18	3.88778450901663e-20
+deconvolution_error	Cancer_Epithelial	apoptosis	bias	-0.0124836035913789	0.00250574225189338
+deconvolution_error	Cancer_Epithelial	apoptosis	RMSE	0.0370587384033844	0.00168583821810598
+deconvolution_error	Cancer_Epithelial	apoptosis	correlation	0.403126861801593	0.0578398899015183
+deconvolution_error	Cancer_Epithelial	apoptosis	direction_agreement	0.67	0.0311244624494106
+deconvolution_error	Cancer_Epithelial	apoptosis	apparent_change_RMSE		
+deconvolution_error	Cancer_Epithelial	apoptosis	fraction_change_RMSE	0.101072713979392	0.00551146334389198
+deconvolution_error	Cancer_Epithelial	apoptosis	bulk_expression_RMSE	0.00353546782373634	8.40304340162177e-05
+expression_only	Cancer_Epithelial	apoptosis	bias	-0.00731477712192147	0.00159473461112234
+expression_only	Cancer_Epithelial	apoptosis	RMSE	0.0236999390019751	0.00140985292547603
+expression_only	Cancer_Epithelial	apoptosis	correlation	0.816765299604849	0.0365233999184693
+expression_only	Cancer_Epithelial	apoptosis	direction_agreement	0.85	0.0252256483233501
+expression_only	Cancer_Epithelial	apoptosis	apparent_change_RMSE		
+expression_only	Cancer_Epithelial	apoptosis	fraction_change_RMSE	0.0444748287531177	0.0028284975431784
+expression_only	Cancer_Epithelial	apoptosis	bulk_expression_RMSE	1.66439758220404e-18	3.50673597554428e-20
+low_abundance	Cancer_Epithelial	apoptosis	bias	-0.0103957753805098	0.00238301683136549
+low_abundance	Cancer_Epithelial	apoptosis	RMSE	0.0355551628708109	0.00169033733635896
+low_abundance	Cancer_Epithelial	apoptosis	correlation	0.415385324395642	0.0558072443448242
+low_abundance	Cancer_Epithelial	apoptosis	direction_agreement	0.69	0.0331262028872274
+low_abundance	Cancer_Epithelial	apoptosis	apparent_change_RMSE		
+low_abundance	Cancer_Epithelial	apoptosis	fraction_change_RMSE	0.00701863450646313	0.000374251387003384
+low_abundance	Cancer_Epithelial	apoptosis	bulk_expression_RMSE	1.99493076642316e-18	3.77234182415601e-20
+reference_mismatch	Cancer_Epithelial	apoptosis	bias	-0.00713153312074541	0.00189603141077538
+reference_mismatch	Cancer_Epithelial	apoptosis	RMSE	0.0286533697058207	0.0015055110881189
+reference_mismatch	Cancer_Epithelial	apoptosis	correlation	0.579850325190104	0.0462957497352246
+reference_mismatch	Cancer_Epithelial	apoptosis	direction_agreement	0.755	0.0316794625910185
+reference_mismatch	Cancer_Epithelial	apoptosis	apparent_change_RMSE		
+reference_mismatch	Cancer_Epithelial	apoptosis	fraction_change_RMSE	0.0344342785728022	0.00212271828508567
+reference_mismatch	Cancer_Epithelial	apoptosis	bulk_expression_RMSE	1.79883067798616e-18	3.46478210542681e-20
+both	immune	apoptosis	bias	-0.00823026211638062	0.00183137996701352
+both	immune	apoptosis	RMSE	0.0275797469538365	0.00140480609659478
+both	immune	apoptosis	correlation	0.777288321631564	0.0264544589079743
+both	immune	apoptosis	direction_agreement	0.82	0.0282348557487502
+both	immune	apoptosis	apparent_change_RMSE		
+both	immune	apoptosis	fraction_change_RMSE	0.012583546034992	0.00109942792652728
+both	immune	apoptosis	bulk_expression_RMSE	1.790455397874e-18	4.03303280295271e-20
+composition_only	immune	apoptosis	bias	-0.000231698215618433	2.31551757980192e-05
+composition_only	immune	apoptosis	RMSE	0.000399411122231997	2.82654222280684e-05
+composition_only	immune	apoptosis	correlation		
+composition_only	immune	apoptosis	direction_agreement		
+composition_only	immune	apoptosis	apparent_change_RMSE	0.000399411122231997	2.82654222280684e-05
+composition_only	immune	apoptosis	fraction_change_RMSE	0.00198727873612392	8.80722582122424e-05
+composition_only	immune	apoptosis	bulk_expression_RMSE	1.79795169786032e-18	3.94590917799752e-20
+deconvolution_error	immune	apoptosis	bias	-0.00218202275143049	0.00206054213168013
+deconvolution_error	immune	apoptosis	RMSE	0.0307809883474147	0.00147355196147859
+deconvolution_error	immune	apoptosis	correlation	0.634368353851007	0.0456268751308652
+deconvolution_error	immune	apoptosis	direction_agreement	0.755	0.0305556631530824
+deconvolution_error	immune	apoptosis	apparent_change_RMSE		
+deconvolution_error	immune	apoptosis	fraction_change_RMSE	0.0659670789123051	0.00328308446053311
+deconvolution_error	immune	apoptosis	bulk_expression_RMSE	0.00353546782373634	8.33227517592813e-05
+expression_only	immune	apoptosis	bias	-0.00312583395526612	0.00196893759498216
+expression_only	immune	apoptosis	RMSE	0.02857722183068	0.00159457694313856
+expression_only	immune	apoptosis	correlation	0.605705109807188	0.0521650801582463
+expression_only	immune	apoptosis	direction_agreement	0.78	0.0298985836884873
+expression_only	immune	apoptosis	apparent_change_RMSE		
+expression_only	immune	apoptosis	fraction_change_RMSE	0.0167795351774911	0.00112670936585852
+expression_only	immune	apoptosis	bulk_expression_RMSE	1.66439758220404e-18	3.36406964540849e-20
+low_abundance	immune	apoptosis	bias	-0.01080738177624	0.00193100046112464
+low_abundance	immune	apoptosis	RMSE	0.0320970721673767	0.00166355303591697
+low_abundance	immune	apoptosis	correlation	0.846711200235436	0.0212806930370291
+low_abundance	immune	apoptosis	direction_agreement	0.8	0.028811940691689
+low_abundance	immune	apoptosis	apparent_change_RMSE		
+low_abundance	immune	apoptosis	fraction_change_RMSE	0.00161642566895856	9.91246795069557e-05
+low_abundance	immune	apoptosis	bulk_expression_RMSE	1.99493076642316e-18	3.88158516977855e-20
+reference_mismatch	immune	apoptosis	bias	-0.00162844607277741	0.00164712671943191
+reference_mismatch	immune	apoptosis	RMSE	0.0226203087513668	0.00125961180270274
+reference_mismatch	immune	apoptosis	correlation	0.835719202678397	0.023167691222551
+reference_mismatch	immune	apoptosis	direction_agreement	0.825	0.0258223229674185
+reference_mismatch	immune	apoptosis	apparent_change_RMSE		
+reference_mismatch	immune	apoptosis	fraction_change_RMSE	0.0244348538755589	0.000956664547270692
+reference_mismatch	immune	apoptosis	bulk_expression_RMSE	1.79883067798616e-18	3.4320719356545e-20
+both	Cancer_Epithelial	immune_interferon	bias	-0.0205447263017356	0.0020959103531817
+both	Cancer_Epithelial	immune_interferon	RMSE	0.0356582192441084	0.00190274856725896
+both	Cancer_Epithelial	immune_interferon	correlation	0.476777522777427	0.0561063510901233
+both	Cancer_Epithelial	immune_interferon	direction_agreement	0.825	0.0264685505733452
+both	Cancer_Epithelial	immune_interferon	apparent_change_RMSE		
+both	Cancer_Epithelial	immune_interferon	fraction_change_RMSE	0.0295276485867971	0.00171685549349154
+both	Cancer_Epithelial	immune_interferon	bulk_expression_RMSE	1.790455397874e-18	4.15845262039892e-20
+composition_only	Cancer_Epithelial	immune_interferon	bias	0.000868920465382411	6.76501527668166e-05
+composition_only	Cancer_Epithelial	immune_interferon	RMSE	0.00124028931545513	9.25417479114804e-05
+composition_only	Cancer_Epithelial	immune_interferon	correlation		
+composition_only	Cancer_Epithelial	immune_interferon	direction_agreement		
+composition_only	Cancer_Epithelial	immune_interferon	apparent_change_RMSE	0.00124028931545513	9.25417479114804e-05
+composition_only	Cancer_Epithelial	immune_interferon	fraction_change_RMSE	0.00459883562450608	0.000216571008868285
+composition_only	Cancer_Epithelial	immune_interferon	bulk_expression_RMSE	1.79795169786032e-18	4.47520534383242e-20
+deconvolution_error	Cancer_Epithelial	immune_interferon	bias	-0.0128078867060843	0.00287739776013467
+deconvolution_error	Cancer_Epithelial	immune_interferon	RMSE	0.0433038485515597	0.00216444142877648
+deconvolution_error	Cancer_Epithelial	immune_interferon	correlation	0.182216868311732	0.0713625777331994
+deconvolution_error	Cancer_Epithelial	immune_interferon	direction_agreement	0.685	0.0345163872993135
+deconvolution_error	Cancer_Epithelial	immune_interferon	apparent_change_RMSE		
+deconvolution_error	Cancer_Epithelial	immune_interferon	fraction_change_RMSE	0.101072713979392	0.00610425901319119
+deconvolution_error	Cancer_Epithelial	immune_interferon	bulk_expression_RMSE	0.00353546782373634	8.04960663463065e-05
+expression_only	Cancer_Epithelial	immune_interferon	bias	-0.0143401678428381	0.00216022359966515
+expression_only	Cancer_Epithelial	immune_interferon	RMSE	0.0337321522958502	0.00163574646197435
+expression_only	Cancer_Epithelial	immune_interferon	correlation	0.79344394952743	0.036441637388876
+expression_only	Cancer_Epithelial	immune_interferon	direction_agreement	0.81	0.0266075728317248
+expression_only	Cancer_Epithelial	immune_interferon	apparent_change_RMSE		
+expression_only	Cancer_Epithelial	immune_interferon	fraction_change_RMSE	0.0444748287531177	0.00284491332946932
+expression_only	Cancer_Epithelial	immune_interferon	bulk_expression_RMSE	1.66439758220404e-18	3.26729129452565e-20
+low_abundance	Cancer_Epithelial	immune_interferon	bias	-0.0236901583063132	0.00238403213888475
+low_abundance	Cancer_Epithelial	immune_interferon	RMSE	0.0412707383690066	0.00171214385392074
+low_abundance	Cancer_Epithelial	immune_interferon	correlation	0.396245136106353	0.0713142650153003
+low_abundance	Cancer_Epithelial	immune_interferon	direction_agreement	0.83	0.0253070938010574
+low_abundance	Cancer_Epithelial	immune_interferon	apparent_change_RMSE		
+low_abundance	Cancer_Epithelial	immune_interferon	fraction_change_RMSE	0.00701863450646313	0.000386537490661973
+low_abundance	Cancer_Epithelial	immune_interferon	bulk_expression_RMSE	1.99493076642316e-18	3.544551517459e-20
+reference_mismatch	Cancer_Epithelial	immune_interferon	bias	-0.0111543486553499	0.0022924804332362
+reference_mismatch	Cancer_Epithelial	immune_interferon	RMSE	0.031232765010434	0.00156517473850469
+reference_mismatch	Cancer_Epithelial	immune_interferon	correlation	0.555817527665558	0.0496366850009943
+reference_mismatch	Cancer_Epithelial	immune_interferon	direction_agreement	0.78	0.0273146484930073
+reference_mismatch	Cancer_Epithelial	immune_interferon	apparent_change_RMSE		
+reference_mismatch	Cancer_Epithelial	immune_interferon	fraction_change_RMSE	0.0344342785728022	0.00212716335631489
+reference_mismatch	Cancer_Epithelial	immune_interferon	bulk_expression_RMSE	1.79883067798616e-18	3.57640153776733e-20
+both	immune	immune_interferon	bias	-0.002648006866298	0.00148479793603742
+both	immune	immune_interferon	RMSE	0.0195166655250457	0.0010434727822354
+both	immune	immune_interferon	correlation	0.871017465973212	0.0166336164449203
+both	immune	immune_interferon	direction_agreement	0.849246231155779	0.0248107592914272
+both	immune	immune_interferon	apparent_change_RMSE		
+both	immune	immune_interferon	fraction_change_RMSE	0.012583546034992	0.00112444104992051
+both	immune	immune_interferon	bulk_expression_RMSE	1.790455397874e-18	4.12604615421601e-20
+composition_only	immune	immune_interferon	bias	0.000275224108334907	1.91066451479766e-05
+composition_only	immune	immune_interferon	RMSE	0.000390362011040739	2.5345316659834e-05
+composition_only	immune	immune_interferon	correlation		
+composition_only	immune	immune_interferon	direction_agreement		
+composition_only	immune	immune_interferon	apparent_change_RMSE	0.000390362011040739	2.5345316659834e-05
+composition_only	immune	immune_interferon	fraction_change_RMSE	0.00198727873612392	8.32484425326554e-05
+composition_only	immune	immune_interferon	bulk_expression_RMSE	1.79795169786032e-18	3.79163437933442e-20
+deconvolution_error	immune	immune_interferon	bias	-0.00411520122067526	0.00139711680218523
+deconvolution_error	immune	immune_interferon	RMSE	0.0218878071183487	0.000974365075677875
+deconvolution_error	immune	immune_interferon	correlation	0.726319572387636	0.0359506766334212
+deconvolution_error	immune	immune_interferon	direction_agreement	0.805	0.0291140598995572
+deconvolution_error	immune	immune_interferon	apparent_change_RMSE		
+deconvolution_error	immune	immune_interferon	fraction_change_RMSE	0.0659670789123051	0.00328062760402086
+deconvolution_error	immune	immune_interferon	bulk_expression_RMSE	0.00353546782373634	7.68922308173399e-05
+expression_only	immune	immune_interferon	bias	-0.00675638947167661	0.00156524217477953
+expression_only	immune	immune_interferon	RMSE	0.0228949678494746	0.00138934103011051
+expression_only	immune	immune_interferon	correlation	0.620378971846502	0.062462938234743
+expression_only	immune	immune_interferon	direction_agreement	0.855	0.0235641159080588
+expression_only	immune	immune_interferon	apparent_change_RMSE		
+expression_only	immune	immune_interferon	fraction_change_RMSE	0.0167795351774911	0.00106799069336128
+expression_only	immune	immune_interferon	bulk_expression_RMSE	1.66439758220404e-18	3.38014979697138e-20
+low_abundance	immune	immune_interferon	bias	-0.0120342361243564	0.00180104016301825
+low_abundance	immune	immune_interferon	RMSE	0.0276005471549954	0.00142458109195918
+low_abundance	immune	immune_interferon	correlation	0.887905932701215	0.0157146320120798
+low_abundance	immune	immune_interferon	direction_agreement	0.905	0.0205586416878415
+low_abundance	immune	immune_interferon	apparent_change_RMSE		
+low_abundance	immune	immune_interferon	fraction_change_RMSE	0.00161642566895856	9.6106455384789e-05
+low_abundance	immune	immune_interferon	bulk_expression_RMSE	1.99493076642316e-18	3.72039710966227e-20
+reference_mismatch	immune	immune_interferon	bias	-0.00513165172611095	0.00125350110550736
+reference_mismatch	immune	immune_interferon	RMSE	0.0175679444639155	0.000934459212431952
+reference_mismatch	immune	immune_interferon	correlation	0.895525126792335	0.015716431369223
+reference_mismatch	immune	immune_interferon	direction_agreement	0.89	0.0226226066134929
+reference_mismatch	immune	immune_interferon	apparent_change_RMSE		
+reference_mismatch	immune	immune_interferon	fraction_change_RMSE	0.0244348538755589	0.00101284804768551
+reference_mismatch	immune	immune_interferon	bulk_expression_RMSE	1.79883067798616e-18	3.43469622270421e-20

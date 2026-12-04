@@ -1,0 +1,62 @@
+date: '2026-12-01'
+status: Post hoc methodological extension of the frozen NeoTRIP analysis
+patients: 150
+treatment_allocation: {CT: 79, CTA: 71}
+expected_pcr_prevalence: 0.42
+observed_models:
+  M0: arm + matching baseline score + three baseline composition fractions + three composition changes
+  M1: M0 + frozen cross fitted residual
+  M2: M0 + D1C2 score
+  M3: M0 + D1C2 minus baseline score
+  composition_scale: 10 absolute percentage points
+  composition_reference: normal epithelium
+  pathway_scale: sample mean and sample SD
+  family: ordinary binomial logit
+  multiplicity: Bonferroni across the six pathway tests within model
+  equivalence_tolerance: 1.0e-7
+simulation:
+  master_seed: 729641
+  ridge_spec: metadata/modeling/stage04_model_spec_v1.yml
+  ridge_folds: 10 outer and 10 inner arm stratified folds
+  ridge_lambda: lambda.1se
+  smoke_repetitions: 2
+  main_repetitions: 1000
+  expression_repetitions: 250
+  batch_size: 25
+  reference_genes: 400
+  reference_gene_selection: Non Hallmark genes sampled across expression ranks
+  predictable_calibration_penalty: 0.1 times sample size on standardized design
+  seed_rule: Master seed plus 10000 times scenario index plus repetition
+  smoke_seed_rule: Add 8000 to repetition
+  active_axes: [immune_interferon, proliferation, apoptosis]
+  composition_error_time_correlation: 0.4
+  score_to_log_expression: 3
+  gene_cell_type_log_sd: 0.25
+  gene_measurement_log_sd: 0.12
+  compartment_pathway_log_enrichment: 0.65
+  composition_effect_multiplier: 0.65
+  clinical_background: 0.25 times treatment plus 0.30 times standardized baseline cancer fraction minus 0.25 times standardized cancer fraction change
+  scenarios:
+    - {id: null_clean, mode: score, OR: 1, predict: 1, latent: 1, eb: 0.15, ef: 0.15, rho: 0, deconv: 0.05, shift: 1}
+    - {id: null_noisy, mode: score, OR: 1, predict: 1, latent: 1, eb: 0.6, ef: 0.8, rho: 0.65, deconv: 0.25, shift: 1.4}
+    - {id: weak, mode: score, OR: 1.25, predict: 1, latent: 1, eb: 0.25, ef: 0.35, rho: 0.3, deconv: 0.10, shift: 1}
+    - {id: moderate, mode: score, OR: 1.5, predict: 1, latent: 1, eb: 0.25, ef: 0.35, rho: 0.3, deconv: 0.10, shift: 1}
+    - {id: strong, mode: score, OR: 2, predict: 1, latent: 1, eb: 0.25, ef: 0.35, rho: 0.3, deconv: 0.10, shift: 1}
+    - {id: predictable, mode: score, OR: 1.5, predict: 1.6, latent: 0.65, eb: 0.6, ef: 0.8, rho: 0.65, deconv: 0.25, shift: 1.4}
+    - {id: unpredictable, mode: score, OR: 1.5, predict: 0.45, latent: 1.35, eb: 0.55, ef: 0.20, rho: 0, deconv: 0.05, shift: 0.6}
+    - {id: expression_null, mode: expression, OR: 1, predict: 1, latent: 1, eb: 0.25, ef: 0.35, rho: 0.3, deconv: 0.10, shift: 1}
+    - {id: expression_mixed, mode: expression, OR: 1.5, predict: 1, latent: 1, eb: 0.25, ef: 0.35, rho: 0.3, deconv: 0.10, shift: 1}
+estimands:
+  latent: Conditional log odds ratio per simulated latent response SD with all six latent effects and true clinical background specified
+  oracle: Joint latent response logit with the shared observed adjustments and known clinical background as offset
+  proxy: Design conditional logit projection of known event probabilities onto each standardized proxy and the shared observed adjustments
+  interpretation: Proxy bias and RMSE use each projection target on its own scale and do not rank methods for estimation of the latent coefficient
+  null_truth: Zero latent pathway coefficient with inactive latent scores drawn independently of active latent scores
+  recovery: Pearson correlation and standardized recovery RMSE before and after projection off the shared covariates
+metrics: [bias, rmse, empirical_se, coverage, null_rejection, power, bonferroni_fwer, latent_correlation, recovery_rmse, failures, monte_carlo_se]
+interpretation:
+  recovery_gain: 0.05 absolute correlation
+  power_gain: 0.05 absolute probability
+  comparison: Paired differences with 95 percent Monte Carlo intervals and all scenarios retained
+  criterion: A consistent advantage requires reproducible recovery and power gains without material loss of calibration or false positive control
+

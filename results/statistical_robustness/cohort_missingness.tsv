@@ -1,0 +1,8 @@
+variable	included_observed	excluded_observed	included_missing	excluded_missing
+has_baseline	150	101	0	0
+has_D1C2	150	101	0	0
+Arm	150	101	0	0
+pCR	150	101	0	0
+baseline_subtype	150	91	0	10
+D1C2_subtype	150	10	0	91
+D1C2_Early_pCR	150	10	0	91

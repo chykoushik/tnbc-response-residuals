@@ -1,6 +1,6 @@
 novelty_audit <- function() {
   output <- data.frame(analysis_component = character(), neotrip_2026_status = character(),
-    paper3_status = character(), overlap_risk = character(), evidence_source = character(),
+    comparison_scope = character(), overlap_risk = character(), evidence_source = character(),
     evidence_location = character(), decision = character())
   base <- paste0(repo_url, "/blob/", repo_commit, "/")
   add <- function(component, location, interpretation, done = TRUE, intended = "Supporting analysis only; not a novelty claim") {
@@ -8,9 +8,9 @@ novelty_audit <- function() {
     line <- sub("^[^:]+:", "", location)
     output <<- rbind(output, data.frame(analysis_component = component,
       neotrip_2026_status = if (done) paste0("ALREADY_PERFORMED: ", interpretation) else paste0("NOT_IDENTIFIED_IN_REVIEWED_SOURCES: ", interpretation),
-      paper3_status = intended, overlap_risk = if (done) "HIGH for this component alone" else "No direct residual-construct overlap found; limited by inaccessible full text/supplements",
+      comparison_scope = intended, overlap_risk = if (done) "HIGH for this component alone" else "No direct residual-construct overlap found; limited by inaccessible full text/supplements",
       evidence_source = paste0(base, file), evidence_location = paste0(file, ":", line),
-      decision = if (done) "DO_NOT_CLAIM_AS_NOVEL" else "RETAIN_FOR_PROTOCOL_REVIEW"))
+      decision = if (done) "PREVIOUSLY_REPORTED" else "RETAIN_FOR_PROTOCOL_REVIEW"))
   }
   add("baseline pathway scoring", "scripts/01-data_download_and_singscore.R:34-97", "All-timepoint TPM matrix is scored with multiScore; baseline analyses consume these scores.")
   add("D1C2 pathway scoring", "scripts/01-data_download_and_singscore.R:34-97", "Same all-timepoint scoring pipeline; D1C2 analysis in scripts/05-Figure4.R:24-35.")

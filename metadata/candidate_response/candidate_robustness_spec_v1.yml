@@ -1,0 +1,12 @@
+created: 2026-12-04
+status: internally specified exploratory analysis
+bootstrap: 1000 patient draws for programs and HORMAD1 with duplicate patients assigned their original folds
+conditional_null: 10000 outcomes per target from its covariate only model with Holm adjustment
+power_odds_ratios: [1.25, 1.5, 1.75, 2, 2.5, 3]
+bootstrap_seed: 80731
+null_seed: 80732
+simulation_seed: 80733
+simulation_replicates: 500
+simulation_escalation: Increase only if paired Monte Carlo uncertainty exceeds 0.03 for rejection probability differences and prevents interpretation
+prediction: Frozen repeated outer folds and five inner folds with Gaussian response residuals generated within training
+limitations: Bootstrap begins with processed data and prediction evaluation is internal

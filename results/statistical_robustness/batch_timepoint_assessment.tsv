@@ -1,0 +1,2 @@
+test	statistic	p	complete_confounding	missing_batch	paired_same_batch	paired_different_batch
+Pearson chi square	0.335176945320108	0.845701792491724	FALSE	0	127	23

@@ -1,0 +1,28 @@
+date: '2026-12-01'
+status: Post hoc biological extension
+axes: [immune_interferon, apoptosis]
+reconstruction: InstaPrism reconstruct_Z_ct_initial using the sample and gene scaler and state posteriors
+compartments: [Cancer_Epithelial, immune, stromal, Normal_Epithelial]
+coverage_minimum: 0.8
+single_cell_minimum_cells: 50
+scoring: Centered positive set singscore with minimum ranks
+outcome_model: Ordinary logit with arm and matching standardized baseline plus three baseline fractions and three composition changes per ten percentage points
+multiplicity: Bonferroni across the two axes and two compartments within each response representation
+prediction: Outcome blind Gaussian ridge with ten outer folds and ten inner folds using lambda.1se
+prediction_baselines: Replace interferon and apoptosis baselines with matching compartment scores and keep the other four frozen bulk baselines as supporting predictors
+mixture_assumptions: Four normalized mean state reference derived components and 400 sampled background genes with a 1e-12 reference floor
+mixture_signal: Independent normal log fold changes with means 0.35 for interferon and 0.25 for apoptosis and SD 0.35
+mixture_error: Multiplicative bulk noise with log SD 0.5
+mixture_low_abundance: Multiply target fraction weights by 0.06 and close fractions
+mixture_reference_mismatch: Gene by compartment log SD 0.6
+mixture_uncertainty: 300 pair bootstrap draws within scenario
+reference_perturbation: Seed 820202 and gene by state log SD 0.15
+sensitivity_sample_universe: 300 paired samples compared with the frozen fit of 401 samples
+independent_mixture: Equal immune and nonimmune expression mass with background averaged across available same sample profiles
+decomposition: Two orders of substitution and their Shapley average using rescored counterfactual mixtures
+mixture_seed: 820201
+mixture_repetitions: 200
+mixture_profiles: Four broad types aggregated from the local BRCA reference
+mixture_conditions: [composition_only, expression_only, both, deconvolution_error, low_abundance, reference_mismatch]
+interpretation: Reconstructed profiles are model based and cannot establish cell intrinsic biology or causal mediation
+

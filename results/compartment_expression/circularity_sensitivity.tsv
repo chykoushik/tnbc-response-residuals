@@ -1,0 +1,9 @@
+sensitivity	result	compartment	axis	measure	method	retained_genes	correlation	RMSE	OR	p	lower	upper	adjusted_p	warnings
+Hallmark_genes_excluded	composition	Cancer_Epithelial		fraction		16160	0.9986278820288	0.0188237890212431						
+Hallmark_genes_excluded	composition	immune		fraction		16160	0.998882645386313	0.0127679868553956						
+Hallmark_genes_excluded	composition	stromal		fraction		16160	0.998497881261934	0.00632445121024294						
+Hallmark_genes_excluded	composition	Normal_Epithelial		fraction		16160	0.995051327750644	0.00731832801576579						
+Hallmark_genes_excluded	outcome_association	bulk	immune_interferon	sample score	baseline_adjusted_change	16160	1	0	1.72829654550877	0.134838877331192	0.843641698616405	3.54061321781072	0.269677754662383	
+Hallmark_genes_excluded	outcome_association	bulk	immune_interferon	sample score	cross_fitted_residual	16160	1	0	1.41675585969996	0.175152562044272	0.856221164483153	2.34425081889418	0.350305124088544	
+Hallmark_genes_excluded	outcome_association	bulk	apoptosis	sample score	baseline_adjusted_change	16160	1	0	1.88809057380393	0.0818218106933481	0.922877677246392	3.86279363211372	0.163643621386696	
+Hallmark_genes_excluded	outcome_association	bulk	apoptosis	sample score	cross_fitted_residual	16160	1	0	1.45873938999911	0.113855885748661	0.913497110562219	2.32942237400766	0.227711771497322	
